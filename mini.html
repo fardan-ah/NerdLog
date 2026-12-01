@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Nerdlog Timer</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<link rel="stylesheet" href="style.css">
+<style>html,body{background:transparent;height:100%;margin:0;overflow:hidden;display:block}
+#pill{position:relative;-webkit-app-region:drag;display:flex;flex-direction:column;justify-content:center;gap:6px;height:100px;margin:8px;padding:0 14px 0 20px;border-radius:28px;background:rgba(8,13,24,.96);border:1px solid rgba(150,175,225,.22)}
+#pill.run{border-color:#f0a04b99}
+.h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#st{font-size:11px;color:var(--mu);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.run #st{color:#34d399}.run #st::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#34d399;margin-right:6px;animation:pl 1.4s infinite}
+#ist{display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;background:rgba(240,160,75,.18);color:#ffd08a;border-radius:14px;padding:3px 12px;font-size:19px;font-weight:500}
+#ist svg{flex:none}
+.r2{display:flex;align-items:center;gap:14px}
+#n{-webkit-app-region:no-drag;flex:1;min-width:0;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.18);border-radius:0;padding:4px 0;font-size:13px;outline:0}#n:focus{border-color:#f0a04b}
+#tm{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:600;white-space:nowrap;text-shadow:0 0 16px #f0a04b66}
+.g{display:flex;gap:6px}.g button{-webkit-app-region:no-drag;width:34px;height:34px;border-radius:50%;padding:0;display:grid;place-items:center;background:rgba(255,255,255,.09);border:0}
+.g button:hover{background:rgba(255,255,255,.2);color:#fff}.g .pri,.g .pri:hover{background:#f0a04b;color:#1a0f03}.g .pri:hover{filter:brightness(1.1)}#dd{display:none;-webkit-app-region:no-drag;margin:0 8px 8px;background:rgba(8,13,24,.97);border:1px solid rgba(150,175,225,.22);border-radius:20px;padding:6px}
+.mh{font-size:11px;letter-spacing:.5px;color:var(--mu);padding:4px 10px 6px}
+#dl2{max-height:180px;overflow-y:auto;padding-right:2px}
+#dl2::-webkit-scrollbar{width:6px}#dl2::-webkit-scrollbar-track{background:transparent}#dl2::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:3px}#dl2::-webkit-scrollbar-thumb:hover{background:rgba(240,160,75,.7)}
+.ro{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;cursor:pointer}.ro:hover{background:rgba(255,255,255,.07)}
+.ro svg{color:#f0a04b;opacity:0;flex:none}.ro:hover svg{opacity:1}
+.dt{width:8px;height:8px;border-radius:50%;flex:none;display:block}
+.nx{flex:1;min-width:0}.nn{font-size:13px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.ss{font-size:11px;color:var(--mu)}
+#ar{-webkit-app-region:no-drag;width:26px;height:26px;border-radius:50%;padding:0;display:grid;place-items:center;background:transparent;border:0;flex:none;margin-left:-8px}#ar svg{transition:transform .2s}#ar.o svg{transform:rotate(180deg)}#ar.o,#ar:hover{background:rgba(255,255,255,.12);color:#f0a04b}
+.em{padding:12px 10px;color:var(--mu);font-size:12px}
+#cf{display:none;position:absolute;inset:0;border-radius:28px;background:rgba(8,13,24,.99);align-items:center;justify-content:space-between;gap:12px;padding:0 16px 0 22px}
+#cf.on{display:flex}
+#cft{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+#cf button{-webkit-app-region:no-drag;padding:7px 14px;border-radius:18px;font-size:13px}
+</style></head><body>
+<div id="pill"><div class="h"><span id="st">Idle</span><span id="ist"><span id="ico"></span><span id="it"></span></span></div>
+<div class="r2"><input id="n" placeholder="Ticket name / ID">
+<button id="ar" title="Paused tickets"></button><div id="tm">00:00:00</div>
+<div class="g"><button class="pri" id="s"></button><button id="d" title="Done"></button><button id="x" title="Hide to taskbar"></button></div></div>
+<div id="cf"><span id="cft"></span><div style="display:flex;gap:8px"><button id="cfn">Cancel</button><button class="pri" id="cfy">Done</button></div></div></div>
+<div id="dd"></div>
+<script src="common.js"></script><script src="mini.js"></script></body></html>
